@@ -84,6 +84,6 @@ COPYING           上游 BSD 3-Clause 许可
 - [x] SpMV 定制内核：连续布局 + stencil 模式快路径（2.4×，见资料仓库 E15）
 - [x] roofline / 有效带宽模型（含不同稀疏度矩阵集，E16 + F4 图）
 - [x] slab 数 × 问题规模二维扫描与厚度启发式（E17）
-- [ ] 资料仓库的报告与图表
+- [x] 资料仓库的报告与图表（Word 稿待确认后转 PDF；PPT 11 页见资料仓 ppt/）
 
 上游 PR：hpcg-benchmark/hpcg#86（课程提交物，不期望合并）。
