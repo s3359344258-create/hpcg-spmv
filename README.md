@@ -84,4 +84,4 @@ web/、index.doc 等    上游快照自带文件，未改动
 - [x] 9 矩阵跨稀疏度 roofline、实测带宽天花板闭环
 - [x] 行对齐消融（证伪）、线程扩展 per-call 重测（2.77×，8 线程后 plateau）
 - [x] 复现脚本固化与数据出处登记
-- [x] 上游 fork 与 PR：hpcg-benchmark/hpcg#86（课程提交物，不期望合并）
+- [x] 上游 fork 与 PR：hpcg-benchmark/hpcg#86
